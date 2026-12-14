@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Access Kahaf Case Triage fields and run the agent.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Kahaf Case Triage Agent</label>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Case.Kahaf_Agent_Status__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Case.Kahaf_Draft_Reply__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Case.Kahaf_Suggested_Priority__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <editable>true</editable>
+        <field>Case.Kahaf_Suggested_Type__c</field>
+        <readable>true</readable>
+    </fieldPermissions>
+    <classAccesses>
+        <apexClass>KahafCaseTriageInvocable</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>KahafCaseTriageService</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <classAccesses>
+        <apexClass>KahafCaseTriageQueueable</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+</PermissionSet>
